@@ -1,0 +1,15 @@
+{
+  "$schema": "https://ui.wensity.com/schema/wensity.json",
+  "version": 1,
+  "registry": "https://ui.wensity.com/api/registry",
+  "components": "components/wensity",
+  "utils": "lib/utils",
+  "tailwind": {
+    "config": "tailwind.config.ts",
+    "css": "app/globals.css"
+  },
+  "aliases": {
+    "components": "@/components/wensity",
+    "utils": "@/lib/utils"
+  }
+}
