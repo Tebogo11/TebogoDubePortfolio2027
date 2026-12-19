@@ -94,6 +94,12 @@ const InquiryForm = () => {
           />
         </Field>
 
+        {state.errors.form && !pending && (
+          <p role="alert" className="text-[13px] text-primary">
+            {state.errors.form}
+          </p>
+        )}
+
         <div className="flex justify-end">
           <button
             type="submit"

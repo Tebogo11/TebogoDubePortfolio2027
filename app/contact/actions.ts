@@ -1,5 +1,3 @@
-"use server";
-
 import type { InquiryState } from "@/lib/inquiry";
 
 const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -30,8 +28,25 @@ export async function submitInquiry(
     return { status: "error", errors, name: "" };
   }
 
-  // Mail API is not connected yet. The pause stands in for the send.
-  await new Promise((resolve) => setTimeout(resolve, 800));
+  try {
+    const response = await fetch("/forms.html", {
+      method: "POST",
+      body: new URLSearchParams({
+        "form-name": "contact",
+        name,
+        email,
+        message,
+      }),
+    });
+
+    if (!response.ok) throw new Error(`Netlify Forms: ${response.status}`);
+  } catch {
+    return {
+      status: "error",
+      errors: { form: "Couldn't send your message. Please try again." },
+      name: "",
+    };
+  }
 
   return { status: "sent", errors: {}, name };
 }

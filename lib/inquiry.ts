@@ -1,6 +1,7 @@
 export const contactInbox = "tebogodube11@outlook.com";
 
 export type InquiryErrors = {
+  form?: string;
   name?: string;
   email?: string;
   message?: string;
