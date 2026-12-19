@@ -12,7 +12,7 @@ export default function Home() {
           command="cat ./index.html"
           line="Websites and mobile apps."
         />
-        <div className="flex h-full w-full flex-col items-center justify-start gap-10 pl-10">
+        <div className="flex h-full w-full flex-col items-center justify-start gap-10 md:pl-5">
           <div className="w-full max-w-none">
             <HTMLHeroItem />
           </div>

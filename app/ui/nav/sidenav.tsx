@@ -61,10 +61,10 @@ const Sidenav = () => {
     <aside className="flex flex-col gap-[10px] w-full md:w-1/4g w-full shrink-0 flex-col md:min-h-[calc(100dvh-20px)] md:w-64">
       <Container className="flex flex-row justify-between  items-center h-fit">
         <div className="flex w-full flex-col max-w-[90%] md:max-w-full">
-          <div className="font-sans text-[15px] font-extrabold uppercase leading-[1.15] tracking-[0.16em] text-background">
+          <div className="font-sans text-[13px] md:text-[15px] font-extrabold uppercase leading-[1.15] tracking-[0.16em] text-background">
             Tebogo Dube
           </div>
-          <h4 className=" leading-3 line-clamp-1 md:line-clamp-2  p-0 mt-2 text-accent text-[12px] font-light uppercase  md:tracking-[-0.05em] box-shadow-lg shadow-aqua  ">
+          <h4 className=" leading-3 line-clamp-1 md:line-clamp-2  p-0  md:mt-2 text-accent text-[10px] md:text-[12px] font-light uppercase  tracking-[-0.05em] box-shadow-lg shadow-aqua  ">
             Full-Stack Software Developer React, Next.js & React Native
           </h4>
         </div>
